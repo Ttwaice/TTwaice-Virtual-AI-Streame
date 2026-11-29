@@ -1,0 +1,78 @@
+{
+  "_comment": "Скін-кадри: кожна емоція має 2 стани рота (closed/open) і, якщо є, варіанти із закритими очима (_blink).",
+  "type": "frames",
+  "width": 1024,
+  "height": 1024,
+  "default": "neutral",
+  "aliases": {
+    "idle": "neutral"
+  },
+  "emotions": {
+    "angry": {
+      "closed": "angry_closed.webp",
+      "closed_blink": "angry_closed_blink.webp",
+      "open": "angry_open.webp",
+      "open_blink": "angry_open_blink.webp"
+    },
+    "confused": {
+      "closed": "confused_closed.webp",
+      "closed_blink": "confused_closed_blink.webp",
+      "open": "confused_open.webp",
+      "open_blink": "confused_open_blink.webp"
+    },
+    "disappointed": {
+      "closed": "disappointed_closed.webp",
+      "open": "disappointed_open.webp"
+    },
+    "fear": {
+      "closed": "fear_closed.webp",
+      "open": "fear_open.webp"
+    },
+    "gift_reaction": {
+      "closed": "gift_reaction_closed.webp",
+      "closed_blink": "gift_reaction_closed_blink.webp",
+      "open": "gift_reaction_open.webp",
+      "open_blink": "gift_reaction_open_blink.webp"
+    },
+    "happy": {
+      "closed": "happy_closed.webp",
+      "closed_blink": "happy_closed_blink.webp",
+      "open": "happy_open.webp",
+      "open_blink": "happy_open_blink.webp"
+    },
+    "interface": {
+      "closed": "interface_closed.webp",
+      "closed_blink": "interface_closed_blink.webp",
+      "open": "interface_open.webp",
+      "open_blink": "interface_open_blink.webp"
+    },
+    "laugh": {
+      "closed": "laugh_closed.webp",
+      "open": "laugh_open.webp"
+    },
+    "neutral": {
+      "closed": "neutral_closed.webp",
+      "closed_blink": "neutral_closed_blink.webp",
+      "open": "neutral_open.webp",
+      "open_blink": "neutral_open_blink.webp"
+    },
+    "sad": {
+      "closed": "sad_closed.webp",
+      "closed_blink": "sad_closed_blink.webp",
+      "open": "sad_open.webp",
+      "open_blink": "sad_open_blink.webp"
+    },
+    "surprised": {
+      "closed": "surprised_closed.webp",
+      "closed_blink": "surprised_closed_blink.webp",
+      "open": "surprised_open.webp",
+      "open_blink": "surprised_open_blink.webp"
+    },
+    "thinking": {
+      "closed": "thinking_closed.webp",
+      "closed_blink": "thinking_closed_blink.webp",
+      "open": "thinking_open.webp",
+      "open_blink": "thinking_open_blink.webp"
+    }
+  }
+}
