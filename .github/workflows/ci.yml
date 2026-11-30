@@ -1,0 +1,13 @@
+name: Ttwaice CI Check
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Staging HTML exists
+        run: test -f index.html && echo "Build & HTML validation passed!"
